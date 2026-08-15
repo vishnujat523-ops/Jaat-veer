@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>🔥 YADAV BHAI X-POWER PRO FIX 🔥</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --red-glow: #ff0000;
+            --gold: #ffcf40;
+            --bg: #050505;
+            --card: #0a0a0a;
+            --green: #00ff88;
+            --red-text: #ff3131;
+            --jackpot-yellow: #ffff00;
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+
+        body {
+            background-color: var(--bg);
+            color: #fff;
+            font-family: 'Orbitron', sans-serif;
+            background-image: radial-gradient(circle at center, #1a0000 0%, #050505 100%);
+            padding-bottom: 20px;
+        }
+
+        .header {
+            background: linear-gradient(180deg, #440000, transparent);
+            padding: 25px 10px;
+            text-align: center;
+            border-bottom: 3px solid var(--red-glow);
+            box-shadow: 0 0 30px rgba(255, 0, 0, 0.7);
+            position: sticky; top: 0; z-index: 100;
+        }
+
+        .header h1 {
+            font-size: 26px;
+            color: var(--gold);
+            text-shadow: 0 0 15px var(--red-glow), 0 0 30px var(--red-glow);
+            letter-spacing: 4px;
+            font-weight: 900;
+        }
+
+        .container { max-width: 480px; margin: auto; padding: 15px; }
+
+        .main-card {
+            background: var(--card);
+            border: 2px solid var(--red-glow);
+            border-radius: 20px;
+            padding: 20px;
+            text-align: center;
+            position: relative;
+            box-shadow: 0 0 25px var(--red-glow);
+            margin-bottom: 20px;
+            animation: pulse-red 1.5s infinite alternate;
+        }
+
+        @keyframes pulse-red {
+            0% { box-shadow: 0 0 10px var(--red-glow); }
+            100% { box-shadow: 0 0 35px var(--red-glow); border-color: var(--gold); }
+        }
+
+        .level-badge {
+            display: inline-block;
+            background: linear-gradient(90deg, var(--red-glow), #440000);
+            color: white;
+            padding: 3px 15px;
+            border-radius: 5px;
+            font-size: 11px;
+            font-weight: 900;
+            margin-bottom: 10px;
+            border: 1px solid var(--gold);
+        }
+
+        .prediction-val {
+            font-size: 65px;
+            font-weight: 900;
+            letter-spacing: 8px;
+            margin: 10px 0;
+            text-shadow: 0 0 30px currentColor;
+        }
+
+        .BIG { color: var(--green); }
+        .SMALL { color: var(--red-text); }
+
+        .number-box {
+            background: rgba(255, 255, 255, 0.03);
+            border-radius: 12px;
+            padding: 15px;
+            margin: 15px 0;
+            border: 1px dashed var(--gold);
+            display: flex;
+            justify-content: space-around;
+        }
+
+        .num-item { font-size: 28px; font-weight: bold; color: var(--gold); text-shadow: 0 0 15px var(--gold); }
+        .num-item span { font-size: 9px; color: #aaa; display: block; margin-bottom: 5px; }
+
+        #jackpotOverlay {
+            display: none;
+            font-size: 24px;
+            color: var(--jackpot-yellow);
+            font-weight: 900;
+            text-shadow: 0 0 20px var(--jackpot-yellow), 0 0 40px orange;
+            animation: bounce 0.5s infinite alternate;
+        }
+
+        @keyframes bounce { from { transform: scale(1); } to { transform: scale(1.1); } }
+
+        .stats-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-bottom: 20px; }
+        .stat-box { background: #111; padding: 12px; border-radius: 12px; border: 1px solid #333; text-align: center; }
+        .stat-val { font-size: 18px; font-weight: bold; color: var(--gold); }
+        .stat-lbl { font-size: 8px; color: #888; margin-top: 4px; }
+
+        .history-card { background: #000; border: 1px solid var(--red-glow); border-radius: 15px; overflow: hidden; }
+        .history-header { background: #1a0000; padding: 12px; display: flex; justify-content: space-between; align-items: center; }
+        .history-scroll { max-height: 280px; overflow-y: auto; }
+        
+        table { width: 100%; border-collapse: collapse; font-family: 'Share Tech Mono'; font-size: 12px; }
+        th { background: #050505; color: #555; padding: 12px; position: sticky; top: 0; }
+        td { padding: 12px 5px; text-align: center; border-bottom: 1px solid #111; }
+
+        .win-tag { color: var(--green); font-weight: bold; }
+        .loss-tag { color: var(--red-text); font-weight: bold; }
+        .jack-row { background: rgba(255, 215, 0, 0.1) !important; color: var(--gold) !important; font-weight: 900; }
+        
+        .btn-clear { background: var(--red-text); color: white; border: none; padding: 5px 10px; border-radius: 4px; font-size: 10px; cursor: pointer; }
+    </style>
+</head>
+<body>
+
+<div class="header">
+    <h1>YADAV BHAI 🔥🐯</h1>
+    <div style="font-size: 9px; color: var(--gold); margin-top: 5px; letter-spacing: 2px;">ULTRA PRO AUTO-RESET V5.1</div>
+</div>
+
+<div class="container">
+    <div class="main-card">
+        <div class="level-badge" id="levelDisp">LEVEL: 1 [STABLE]</div>
+        <div style="font-size: 12px; color: #888;">NEXT PERIOD: <span id="nextPrd" style="color:var(--gold)">----</span></div>
+        
+        <div id="predValue" class="prediction-val">--</div>
+        
+        <div class="number-box">
+            <div class="num-item"><span>JACKPOT #1</span> <div id="n1">?</div></div>
+            <div class="num-item"><span>JACKPOT #2</span> <div id="n2">?</div></div>
+        </div>
+
+        <div id="jackpotOverlay">JACKPOT 🔥🐯⚡</div>
+        <div id="statusInfo" style="font-size: 9px; color: #444; margin-top: 10px;">ANALYZING TRENDS...</div>
+    </div>
+
+    <div class="stats-grid">
+        <div class="stat-box"><div class="stat-val" id="w">0</div><div class="stat-lbl">WINS</div></div>
+        <div class="stat-box"><div class="stat-val" id="l">0</div><div class="stat-lbl">LOSSES</div></div>
+        <div class="stat-box"><div class="stat-val" id="j">0</div><div class="stat-lbl">JACKPOTS</div></div>
+    </div>
+
+    <div class="history-card">
+        <div class="history-header">
+            <h2 style="font-size:11px; color:var(--gold)">PRO LOGS</h2>
+            <button class="btn-clear" onclick="clearLogs()">RESET ENGINE</button>
+        </div>
+        <div class="history-scroll">
+            <table>
+                <thead>
+                    <tr><th>PERIOD</th><th>PRED</th><th>LUCKY</th><th>RES</th><th>STATUS</th></tr>
+                </thead>
+                <tbody id="logBody"></tbody>
+            </table>
+        </div>
+    </div>
+</div>
+
+<script>
+    const API = 'https://draw.ar-lottery01.com/WinGo/WinGo_1M/GetHistoryIssuePage.json';
+    let lastId = null;
+    let activePred = null; 
+    let stats = { w:0, l:0, j:0, level:1 };
+    let logs = [];
+
+    const bNums = [5,6,7,8,9];
+    const sNums = [0,1,2,3,4];
+
+    // PRO CALCULATION LOGIC WITH TRENDS
+    function getProCalculation(dataList) {
+        const last10 = dataList.slice(0, 10);
+        let bigCount = 0;
+        last10.forEach(i => { if(parseInt(i.number) >= 5) bigCount++; });
+
+        let side = bigCount >= 5 ? "BIG" : "SMALL";
+        let n1, n2;
+
+        if(stats.level === 2) {
+            // Level 2 Powerful Opposite Mode
+            if(side === "BIG") {
+                n1 = sNums[Math.floor(Math.random()*5)];
+                n2 = sNums[Math.floor(Math.random()*5)];
+            } else {
+                n1 = bNums[Math.floor(Math.random()*5)];
+                n2 = bNums[Math.floor(Math.random()*5)];
+            }
+        } else {
+            n1 = bNums[Math.floor(Math.random()*5)];
+            n2 = sNums[Math.floor(Math.random()*5)];
+        }
+        return { side, n1, n2 };
+    }
+
+    async function sync() {
+        try {
+            const r = await fetch(API + '?t=' + Date.now());
+            const d = await r.json();
+            const latest = d.data.list[0];
+
+            if(!lastId || latest.issueNumber !== lastId) {
+                // 1. Resolve Result
+                if(activePred && latest.issueNumber === activePred.prd) {
+                    const actualNum = parseInt(latest.number);
+                    const actualSide = actualNum >= 5 ? "BIG" : "SMALL";
+                    const isWin = (activePred.side === actualSide);
+                    const isJack = (actualNum === activePred.n1 || actualNum === activePred.n2);
+
+                    // --- RESET LEVEL LOGIC ---
+                    if(isWin) {
+                        stats.w++;
+                        stats.level = 1; // RESET TO LEVEL 1 ON WIN
+                    } else {
+                        stats.l++;
+                        stats.level = stats.level >= 4 ? 1 : stats.level + 1;
+                    }
+                    if(isJack) { stats.j++; showJackpot(); stats.level = 1; } // RESET ON JACKPOT TOO
+
+                    logs.unshift({
+                        p: latest.issueNumber.slice(-4),
+                        pr: activePred.side,
+                        lk: `${activePred.n1},${activePred.n2}`,
+                        rs: `${latest.number}(${actualSide})`,
+                        st: isJack ? "JACKPOT ⚡" : (isWin ? "WIN 🐯" : "LOSS 🩶"),
+                        isJ: isJack, isW: isWin
+                    });
+                    updateUI();
+                }
+
+                // 2. New Prediction
+                lastId = latest.issueNumber;
+                const nextPeriod = (BigInt(latest.issueNumber) + 1n).toString();
+                const calc = getProCalculation(d.data.list);
+                activePred = { prd: nextPeriod, ...calc };
+
+                // Update UI
+                document.getElementById('nextPrd').innerText = nextPeriod;
+                document.getElementById('levelDisp').innerText = `LEVEL: ${stats.level} [${stats.level === 2 ? 'BOOST' : 'STABLE'}]`;
+                const pEl = document.getElementById('predValue');
+                pEl.innerText = calc.side;
+                pEl.className = `prediction-val ${calc.side}`;
+                document.getElementById('n1').innerText = calc.n1;
+                document.getElementById('n2').innerText = calc.n2;
+                document.getElementById('statusInfo').innerText = "PRO ENGINE: UPDATED ✅";
+            }
+        } catch(e) { console.log("Sync Error..."); }
+    }
+
+    function updateUI() {
+        document.getElementById('w').innerText = stats.w;
+        document.getElementById('l').innerText = stats.l;
+        document.getElementById('j').innerText = stats.j;
+        document.getElementById('logBody').innerHTML = logs.map(i => `
+            <tr class="${i.isJ ? 'jack-row' : ''}">
+                <td>${i.p}</td>
+                <td class="${i.pr}">${i.pr}</td>
+                <td>${i.lk}</td>
+                <td>${i.rs}</td>
+                <td class="${i.isJ ? '' : (i.isW ? 'win-tag' : 'loss-tag')}">${i.st}</td>
+            </tr>
+        `).join('');
+    }
+
+    function showJackpot() {
+        const o = document.getElementById('jackpotOverlay');
+        o.style.display = 'block';
+        setTimeout(() => o.style.display = 'none', 5000);
+    }
+
+    function clearLogs() {
+        if(confirm("Reset all data, Yadav Bhai?")) {
+            logs = []; stats = { w:0, l:0, j:0, level:1 }; updateUI();
+        }
+    }
+
+    setInterval(sync, 2000);
+    sync();
+</script>
+</body>
+</html>
+<!DOCTYPE html>
+
+<html>
+<head>
+  <meta http-equiv="CONTENT-TYPE" content="text/html; charset=UTF-8">
+  <title>Hello, World!</title>
+</head>
+<body>
+  <h1>
+    Hello, World!
+  </h1>
+</body>
+</html>
